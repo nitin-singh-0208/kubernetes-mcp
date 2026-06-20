@@ -1,0 +1,21 @@
+spring:
+  main:
+    web-application-type: none
+    banner-mode: "off"
+  ai:
+    mcp:
+      server:
+        name: kubernetes-mcp-server
+        version: 0.0.1
+        type: SYNC
+        instructions: >-
+          This MCP server exposes read-only tools to inspect the Kubernetes cluster
+          configured by the current kubeconfig context: list pods (optionally scoped
+          to a namespace) and fetch recent logs for a named pod (with optional
+          namespace, container, and tail line count).
+
+logging:
+  pattern:
+    console: ""
+  file:
+    name: /tmp/kubernetes-mcp-server.log

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "kubernetes-mcp-server": {
+      "type": "stdio",
+      "command": "java",
+      "args": [
+        "-Dspring.main.web-application-type=none",
+        "-jar",
+        "${workspaceFolder}/target/kubernetes-mcp-server-0.0.1-SNAPSHOT.jar"
+      ]
+    }
+  }
+}
